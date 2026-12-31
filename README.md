@@ -62,6 +62,7 @@ plymouth-set-default-theme -R themename
 * [plymouth-theme-scp](https://github.com/TechCiel/plymouth-theme-scp)
 * [plymouth-theme-simple-image/](https://github.com/barskern/plymouth-theme-simple-image)
 * [rpi3plymouth](https://github.com/naens/rpi3plymouth)
+* [Segue](https://github.com/irisblur17/plymouth-segue)
 * [ubntu darwin](https://github.com/ashutoshgngwr/ubuntu-darwin)
 * [watch-dogs](https://github.com/1BB3/watch-dogs)
 
